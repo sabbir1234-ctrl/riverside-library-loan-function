@@ -1,0 +1,15 @@
+{
+  "name": "riverside-library-loan-records",
+  "version": "1.0.0",
+  "description": "Azure Function used by the Camunda process 'Riverside Library - Borrow a Book' to store loan receipts and reservations in Azure Blob Storage",
+  "main": "src/functions/*.js",
+  "scripts": {
+    "start": "func start",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@azure/functions": "^4.5.0",
+    "@azure/storage-blob": "^12.17.0"
+  }
+}

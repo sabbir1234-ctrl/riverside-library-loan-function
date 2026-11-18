@@ -1,0 +1,9 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "LOAN_STORAGE_CONNECTION": "<paste the storage account connection string here - never commit it>",
+    "LOAN_CONTAINER": "loan-records"
+  }
+}

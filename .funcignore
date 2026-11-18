@@ -1,0 +1,4 @@
+test
+local.settings*.json
+.gitignore
+*.zip
